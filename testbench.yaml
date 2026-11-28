@@ -1,0 +1,7 @@
+providers:
+  - JohwiStudio\ArtisanUi\ArtisanUiServiceProvider
+
+env:
+  - APP_ENV=local
+  - APP_KEY=base64:YWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWE=
+  - ARTISAN_UI_ENABLED=true

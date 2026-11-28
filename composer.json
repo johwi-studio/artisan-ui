@@ -1,0 +1,61 @@
+{
+    "name": "johwi-studio/artisan-ui",
+    "description": "A lightweight web UI to browse and run Laravel Artisan commands without the CLI.",
+    "keywords": [
+        "laravel",
+        "artisan",
+        "ui",
+        "console",
+        "dashboard"
+    ],
+    "type": "library",
+    "license": "MIT",
+    "homepage": "https://github.com/johwi-studio/artisan-ui",
+    "support": {
+        "issues": "https://github.com/johwi-studio/artisan-ui/issues",
+        "source": "https://github.com/johwi-studio/artisan-ui"
+    },
+    "authors": [
+        {
+            "name": "johwi-studio",
+            "homepage": "https://github.com/johwi-studio"
+        }
+    ],
+    "require": {
+        "php": "^8.1",
+        "illuminate/console": "^10.0|^11.0|^12.0|^13.0",
+        "illuminate/http": "^10.0|^11.0|^12.0|^13.0",
+        "illuminate/routing": "^10.0|^11.0|^12.0|^13.0",
+        "illuminate/support": "^10.0|^11.0|^12.0|^13.0",
+        "illuminate/view": "^10.0|^11.0|^12.0|^13.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^8.0|^9.0|^10.0|^11.0",
+        "phpunit/phpunit": "^10.0|^11.0|^12.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "JohwiStudio\\ArtisanUi\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "JohwiStudio\\ArtisanUi\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "JohwiStudio\\ArtisanUi\\ArtisanUiServiceProvider"
+            ]
+        }
+    },
+    "scripts": {
+        "test": "phpunit"
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true,
+    "config": {
+        "sort-packages": true
+    }
+}
